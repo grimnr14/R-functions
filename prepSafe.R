@@ -250,7 +250,6 @@ prepSafety<-function(year=2022,geography="county"){
   out<-out[,c("geoid","robbery","assault","homicide","sexoffense","violent","advocacy_civic_service_org","ambulance","bar_cafe_restaurant","business_labor_political_org","hospitals","liquor_store","mental_health_prov","park_museum_historical","religious_org","social_assist","per.elig.voted","per.registered",
               #"firearm.death","homicide.death","unintentional.poisoning",
               "dealer")]
-  out[is.na(out)]<-0
   remove(map2,vote,agencies,d,outs,wonder,atf)
   gc()
   out
